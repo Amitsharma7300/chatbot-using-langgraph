@@ -11,7 +11,7 @@ featuring persistent conversation history, tool usage, and web search.
 - Stock price lookup via **Alpha Vantage API**.
 - Calculator tool for basic arithmetic.
 - Streamlit UI with multiple conversations support.
-
+- Use streaming
 ---
 
 
